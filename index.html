@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop de Tecnologias Web</title>
+</head>
+<body>
+
+    <header>
+        <h1>Workshop de Introdução ao Desenvolvimento Web</h1>
+        <nav>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#horario">Horário</a></li>
+                <li><a href="#inscricao">Inscrição</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="sobre">
+            <h2>Sobre a Formação</h2>
+            <p>Sessão prática de <strong>100 minutos</strong> focada na criação de documentos
+                <em>HTML5</em> bem estruturados.</p>
+                <img src="https://placehold.co/700x200/0f172a/38bdf8?text=Estrutura+Semantica+HTML5"
+                alt="Diagrama da estrutura semântica em HTML5">
+            </section>
+            <section id="horario">
+                <h2>Cronograma da Sessão</h2>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Bloco</th>
+                            <th>Duração</th>
+                            <th>Tópico Principal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Bloco 1</td>
+                            <td>15 min</td>
+                            <td>VS Code e Live Server</td>
+                        </tr>
+                        <tr>
+                            <td>Bloco 2</td>
+                            <td>45 min</td>
+                            <td>Tipografia, Listas e Hiperligações</td>
+                        </tr>
+                        <tr>
+                            <td>Bloco 3</td>
+                            <td>40 min</td>
+                            <td>Semântica, Tabelas e Formulários</td>
+                        </tr>
+                        <tr>
+                            <td>Fase de consolidação e avaliação</td>
+                            <td>10 min</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <section id="inscricao">
+                <h2>Formulário de Inscrição</h2>
+                <form action="#" method="post">
+                    <p>
+                        <label for="nome">Nome Completo:</label><br>
+                        <input type="text" id="nome" name="nome" placeholder="Ex.: Ana Silva" required>
+                    </p>
+                    <p>
+                        <label for="nome">Idade ou ano de frequência:</label><br>
+                        <input type="number" id="idade" Age="idade" placeholder="min = 16 e max = 99" required>
+                    </p>
+                    <p>
+                        <label for="email">Correio Eletrónico:</label><br>
+                        <input type="email" id="email" name="email" placeholder="ana@exemplo.com"
+                        required>
+                </p>
+                <p>
+                    <label for="nivel">Nível de Experiência:</label><br>
+                    <select id="nivel" name="nivel">
+                        <option value="iniciante">Iniciante (Primeiro contacto)</option>
+                        <option value="intermédio">Intermédio (Já conheço o básico)</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="observacoes">Dúvidas ou Objetivos:</label><br>
+                    <textarea id="observacoes" name="observacoes" rows="3" cols="35"></textarea>
+                </p>
+                <button type="submit">Submeter Inscrição</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <hr>
+        <p>© 2026 — Laboratório de Desenvolvimento Web. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
